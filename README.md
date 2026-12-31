@@ -2,6 +2,13 @@
 
 A small portfolio project using synthetic 2025 retail sales. It demonstrates data preparation in Python, aggregation in SQL, and a dashboard design ready to reproduce in Power BI.
 
+## Key findings (synthetic data, 2025)
+- Revenue was ₹11.18 crore and profit ₹3.12 crore, a 27.9% margin.
+- Laptops made up 70.8% of revenue and 61.5% of profit, with the lowest category margin (24.2%).
+- Margin was 31.1% on undiscounted orders and 19.9% on orders discounted 15%.
+- West was the largest region (29.4% of revenue). Regional margins were similar (27.5% to 28.5%).
+- December had the highest revenue (₹1.22 crore) and September the lowest (₹72.8 lakh).
+
 ## Explore
 Open `dashboard.html` in a browser. Filter by region, category or month. The standalone dashboard runs offline.
 

@@ -77,49 +77,58 @@
     {
       "region": "West",
       "revenue": 32904859.25,
-      "profit": 9121709.25
+      "profit": 9121709.25,
+      "margin_pct": 27.72
     },
     {
       "region": "East",
       "revenue": 28573919.05,
-      "profit": 8157619.05
+      "profit": 8157619.05,
+      "margin_pct": 28.55
     },
     {
       "region": "North",
       "revenue": 26827208.2,
-      "profit": 7368408.2
+      "profit": 7368408.2,
+      "margin_pct": 27.47
     },
     {
       "region": "South",
       "revenue": 23467386.65,
-      "profit": 6521136.65
+      "profit": 6521136.65,
+      "margin_pct": 27.79
     }
   ],
   "categories": [
     {
       "category": "Laptops",
       "units": 1507,
-      "revenue": 79138061.1
+      "revenue": 79138061.1,
+      "profit": 19159461.1
     },
     {
       "category": "Displays",
       "units": 1479,
-      "revenue": 18192100.5
+      "revenue": 18192100.5,
+      "profit": 6064300.5
     },
     {
       "category": "Storage",
       "units": 1376,
-      "revenue": 7837093.6
+      "revenue": 7837093.6,
+      "profit": 2883493.6
     },
     {
       "category": "Keyboards",
       "units": 1380,
-      "revenue": 4589288.4
+      "revenue": 4589288.4,
+      "profit": 2105288.4
     },
     {
       "category": "Accessories",
       "units": 1414,
-      "revenue": 2016829.55
+      "revenue": 2016829.55,
+      "profit": 956329.55
     }
   ]
 }

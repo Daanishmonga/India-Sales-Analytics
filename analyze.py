@@ -10,11 +10,13 @@ db.execute('CREATE TABLE sales (order_id TEXT PRIMARY KEY, order_date TEXT, regi
 for r in rows:
     db.execute('INSERT INTO sales VALUES (?,?,?,?,?,?,?,?,?,?)', (r['order_id'],r['order_date'],r['region'],r['category'],int(r['quantity']),float(r['unit_price']),float(r['unit_cost']),float(r['discount']),float(r['revenue']),float(r['profit'])))
 db.row_factory = sqlite3.Row
-queries = {
-    'monthly': "SELECT substr(order_date,1,7) AS month, ROUND(SUM(revenue),2) AS revenue, ROUND(SUM(profit),2) AS profit, COUNT(*) AS orders FROM sales GROUP BY 1 ORDER BY 1",
-    'regions': 'SELECT region, ROUND(SUM(revenue),2) AS revenue, ROUND(SUM(profit),2) AS profit FROM sales GROUP BY region ORDER BY revenue DESC',
-    'categories': 'SELECT category, SUM(quantity) AS units, ROUND(SUM(revenue),2) AS revenue FROM sales GROUP BY category ORDER BY revenue DESC'
-}
+# analysis.sql is the single source of the queries, in this order.
+sql = (base / 'analysis.sql').read_text(encoding='utf-8')
+statements = [s.strip() for s in sql.split(';') if s.strip()]
+names = ['monthly', 'regions', 'categories']
+if len(statements) != len(names):
+    raise SystemExit(f'Expected {len(names)} queries in analysis.sql, found {len(statements)}.')
+queries = dict(zip(names, statements))
 result = {key: [dict(row) for row in db.execute(query)] for key,query in queries.items()}
 (base / 'summary.json').write_text(json.dumps(result, indent=2), encoding='utf-8')
 print('Wrote summary.json with monthly, regional and category results.')
