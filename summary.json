@@ -1,0 +1,125 @@
+{
+  "monthly": [
+    {
+      "month": "2025-01",
+      "revenue": 8996515.8,
+      "profit": 2568765.8,
+      "orders": 194
+    },
+    {
+      "month": "2025-02",
+      "revenue": 8848893.15,
+      "profit": 2443643.15,
+      "orders": 171
+    },
+    {
+      "month": "2025-03",
+      "revenue": 10984382.55,
+      "profit": 2974232.55,
+      "orders": 232
+    },
+    {
+      "month": "2025-04",
+      "revenue": 8889505.05,
+      "profit": 2369105.05,
+      "orders": 181
+    },
+    {
+      "month": "2025-05",
+      "revenue": 9281709.75,
+      "profit": 2623709.75,
+      "orders": 197
+    },
+    {
+      "month": "2025-06",
+      "revenue": 10256402.35,
+      "profit": 2833852.35,
+      "orders": 196
+    },
+    {
+      "month": "2025-07",
+      "revenue": 8873022.05,
+      "profit": 2482122.05,
+      "orders": 198
+    },
+    {
+      "month": "2025-08",
+      "revenue": 9044571.55,
+      "profit": 2534121.55,
+      "orders": 201
+    },
+    {
+      "month": "2025-09",
+      "revenue": 7279160.4,
+      "profit": 2036360.4,
+      "orders": 188
+    },
+    {
+      "month": "2025-10",
+      "revenue": 8565369.95,
+      "profit": 2466969.95,
+      "orders": 202
+    },
+    {
+      "month": "2025-11",
+      "revenue": 8541377.1,
+      "profit": 2523377.1,
+      "orders": 208
+    },
+    {
+      "month": "2025-12",
+      "revenue": 12212463.45,
+      "profit": 3312613.45,
+      "orders": 232
+    }
+  ],
+  "regions": [
+    {
+      "region": "West",
+      "revenue": 32904859.25,
+      "profit": 9121709.25
+    },
+    {
+      "region": "East",
+      "revenue": 28573919.05,
+      "profit": 8157619.05
+    },
+    {
+      "region": "North",
+      "revenue": 26827208.2,
+      "profit": 7368408.2
+    },
+    {
+      "region": "South",
+      "revenue": 23467386.65,
+      "profit": 6521136.65
+    }
+  ],
+  "categories": [
+    {
+      "category": "Laptops",
+      "units": 1507,
+      "revenue": 79138061.1
+    },
+    {
+      "category": "Displays",
+      "units": 1479,
+      "revenue": 18192100.5
+    },
+    {
+      "category": "Storage",
+      "units": 1376,
+      "revenue": 7837093.6
+    },
+    {
+      "category": "Keyboards",
+      "units": 1380,
+      "revenue": 4589288.4
+    },
+    {
+      "category": "Accessories",
+      "units": 1414,
+      "revenue": 2016829.55
+    }
+  ]
+}
